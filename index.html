@@ -1,0 +1,80 @@
+
+· html
+<head>
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        #mensaje {
+            margin-top: 20px;
+            font-size: 20px;
+            color: #38bdf8;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🎮 Gaming Zone</h1>
+    <p>Tu sitio de videojuegos favorito</p>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Juegos</a>
+    <a href="#">Noticias</a>
+    <a href="#">Contacto</a>
+</nav>
+
+<div class="container">
+
+    <h2>🔥 Juegos populares</h2>
+
+    <div class="games">
+
+        <div class="game-card">
+            <h3>Free Fire</h3>
+            <p>Juego de batalla real</p>
+            <button onclick="mostrarJuego('Free Fire')">Ver juego</button>
+        </div>
+
+        <div class="game-card">
+            <h3>Minecraft</h3>
+            <p>Juego de construcción</p>
+            <button onclick="mostrarJuego('Minecraft')">Ver juego</button>
+        </div>
+
+        <div class="game-card">
+            <h3>Call of Duty</h3>
+            <p>Juego de disparos</p>
+            <button onclick="mostrarJuego('Call of Duty')">Ver juego</button>
+        </div>
+
+        <div class="game-card">
+            <h3>Fortnite</h3>
+            <p>Juego de supervivencia</p>
+            <button onclick="mostrarJuego('Fortnite')">Ver juego</button>
+        </div>
+
+    </div>
+
+    <p id="mensaje"></p>
+
+</div>
+
+<footer>
+    <p>© 2026 Gaming Zone - Todos los derechos reservados</p>
+</footer>
+
+<script>
+
+function mostrarJuego(nombre) {
+    document.getElementById("mensaje").innerHTML = "Has seleccionado el juego: " + nombre + " 🎮";
+}
+
+</script>
+
+</body>
+</html>
